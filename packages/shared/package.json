@@ -1,0 +1,10 @@
+{
+  "name": "@ai-qa-assistant/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "types": "./src/models.ts",
+  "exports": {
+    ".": "./src/models.ts"
+  }
+}
